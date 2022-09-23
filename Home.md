@@ -1,11 +1,12 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%93%84-Debriefing)
-* 🔍 [Analyseren](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%94%8D-Analyseren)
-* ✏️  [Ontwerpen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
-* 🔨  [Bouwen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%94%A8-Bouwen)
-* 📑  [Integreren](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%93%91-Integreren)
-* 🎮  [Testen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%8E%AE-Testen)
+* 🌞 [Persoonlijk proces](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%93%84-Debriefing)
+* 🥅 [Leerdoelen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%94%8D-Analyseren)
+
+De volledige wiki van de squad-page, wat is geschreven volgens de dev-lifecycle, vindt je hier:
+
+* 🌌 [Squad-page wiki](https://github.com/r20222/your-tribe-squad-page/wiki)
+
 
 Neem eens een kijkje door de applicatie:
-* 💻 [Code](https://github.com/Amberhva/your-tribe-profile-card)
+* 💻 [Code](https://github.com/r20222/your-tribe-squad-page)
